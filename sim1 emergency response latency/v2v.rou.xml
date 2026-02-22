@@ -1,0 +1,5 @@
+<routes>
+    <vType id="v2v_veh" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="25" guiShape="passenger"/>
+
+    <flow id="f1" type="v2v_veh" beg="0" end="100" number="50" from="A0B0" to="B0A0" departPos="base" departSpeed="max"/>
+</routes>
